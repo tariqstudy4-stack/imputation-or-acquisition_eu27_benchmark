@@ -1,6 +1,6 @@
 # Imputation or Acquisition? An EU-27 Input-Output Benchmark Locating the Boundary of Gap-Filling in Life Cycle Inventories
 
-Companion repository for the manuscript submitted to the 34th CIRP Conference on
+Companion repository for the manuscript accepted at the 34th CIRP Conference on
 Life Cycle Engineering (CIRP LCE 2027):
 
 > T. A. Khan, R. Kumar, V. Jayakumar, F. Cerdas, K. S. Sangwan, N. Khanna,
