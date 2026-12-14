@@ -65,6 +65,26 @@ Built matrices (`A_eu.npy`, `B_eu.npy`, `C_eu.npy`, `meta_eu.json`) are included
 6 July 2026; cite both dataset codes and this extraction date in any Data Availability
 statement, since Eurostat revises these tables periodically.
 
+### Rebuilding the matrices from Eurostat
+
+`code/build_eu_matrices.py` downloads the two tables above and rebuilds `A_eu.npy`
+and `B_eu.npy` (C is fixed and not rebuilt):
+
+```
+python code/build_eu_matrices.py            # writes data_build/rebuilt/
+python code/build_eu_matrices.py --compare  # also compares with data_build/
+```
+
+The script fetches Eurostat's current version of the 2022 tables, not the version
+used in the paper. The paper used the version extracted on 6 July 2026; Eurostat
+has since revised both tables (the versions retrieved on 14 December 2026 are dated
+30 November 2026 for env_ac_ainah_r2 and 7 December 2026 for naio_10_cp1750). A
+rebuild from the revised tables does not reproduce the stored matrices exactly:
+total CO2 emissions agree within 0.2%, and the correlation between rebuilt and
+stored cells is 0.995 for A and 0.999 for B. The stored matrices in `data_build/`
+are the reference for every result in the paper. The script writes the Eurostat
+table dates to `data_build/rebuilt/source.json`.
+
 ## Experiment design
 
 Targets: 19 manufacturing industries (NACE C10-12 through C33), 171 pairwise comparisons
