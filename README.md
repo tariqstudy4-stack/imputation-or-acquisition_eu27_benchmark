@@ -284,11 +284,11 @@ The revised manuscript reports 500 seeds per condition (the 3-seed files in `res
 
 | Result in the manuscript | Script | Output |
 |---|---|---|
-| Main grid, five methods (Table 1, Fig. 1a-f, h) | `code/run500.py <pattern> <methods> <seed0> <seed1>` | `results/res_<pattern>_*_0_500.csv` |
-| Row-mean reference (Table 1, Fig. 1, Fig. S1) | `code/rowmean.py` | `results/res_ROWMEAN_0_500.csv`, `results/dose_ROWMEAN_0_200.csv` |
-| Factorial comparison with interval width (Table 2) | `code/fact_width.py <pattern> <seed0> <seed1>` | `results/fact_*_0_500.csv` |
-| GSD sweep (Fig. 1g) | `code/ana500.py <pattern> <seed0> <seed1>` | `results/sweep_*.csv` |
-| Supplier dose experiment (Fig. S1) | `code/dose500.py` | `results/dose_*_0_200.csv` (200 seeds) |
+| Main grid, five methods (Table 2, Table S1, Fig. 1a-f, h) | `code/run500.py <pattern> <methods> <seed0> <seed1>` | `results/res_<pattern>_*_0_500.csv` |
+| Row-mean reference (Table 2, Table S1, Fig. 1, Fig. S1) | `code/rowmean.py` | `results/res_ROWMEAN_0_500.csv`, `results/dose_ROWMEAN_0_200.csv` |
+| Factorial comparison with interval width (Table 1, Table S2) | `code/fact_width.py <pattern> <seed0> <seed1>` | `results/fact_*_0_500.csv` |
+| GSD sweep (Fig. 1g, Table S3) | `code/ana500.py <pattern> <seed0> <seed1>` | `results/sweep_*.csv` |
+| Supplier dose experiment (Fig. S1, Table S4) | `code/dose500.py` | `results/dose_*_0_200.csv` (200 seeds) |
 | Interval factors around other point estimates (Table S5) | `code/center_test.py <pattern> <seed0> <seed1>`, `code/center_summary.py` | `results/center_*_0_500.csv`, `results/center_summary.json` |
 | Monte Carlo draw check (Table S6) | `code/draws_check.py <seed0> <seed1>` | `results/draws_check_0_50.csv` |
 | Mean error, median coverage, flip-rate intervals (Table S1) | `code/summary_extra.py` (run from the repository root) | `results/summary_extra.json` |
